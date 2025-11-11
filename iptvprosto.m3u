@@ -1,0 +1,119 @@
+#EXTM3U
+#EXTINF:-1,Discovery HD
+http://ott.watch/stream/H7V1HWZIHW/177.m3u8
+#EXTINF:0 tvg-id="discovery" tvg-logo="https://af-play.com/storage/images/pack_logos/4b11ca01609aec5eaa0071c0b4f3567c.png" catchup-source="http://bethoven.af-stream.com/discovery/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Discovery Channel
+http://bethoven.af-stream.com:1600/s/fqytyg8v/discovery/video.m3u8
+#EXTINF:0 tvg-id="discovery-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/e30f4486830982bac133070116ea18a7.png" catchup-source="http://bethoven.af-stream.com/discovery-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Discovery Channel HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/discovery-hd/video.m3u8
+#EXTINF:0 tvg-id="discovery-hd-orig" tvg-logo="https://af-play.com/storage/images/pack_logos/e5d4391b01c1c73cefe4b9969a60104f.png" catchup-source="http://bethoven.af-stream.com/discovery-hd-orig/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Discovery Channel HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/discovery-hd-orig/video.m3u8
+#EXTINF:0  tvg-id="nat-geo-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/nat-geo-hd.png" catchup-source="http://bethoven.af-stream.com/nat-geo-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",National Geographic HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/nat-geo-hd/video.m3u8
+#EXTINF:0 tvg-id="pervyj" tvg-logo="https://af-play.com/storage/images/pack_logos/cdef747b13675ef8302fe8283b7de688.png" catchup-source="http://bethoven.af-stream.com/pervyj/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый канал
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj/video.m3u8
+#EXTINF:0 tvg-id="pervyj-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/pervyj-hd.png" catchup-source="http://bethoven.af-stream.com/pervyj-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj-hd/video.m3u8
+#EXTINF:0 tvg-id="pervyj-hd-orig" tvg-logo="https://af-play.com/storage/images/channel_logos/pervyj-hd.png" catchup-source="http://bethoven.af-stream.com/pervyj-hd-orig/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj-hd-orig/video.m3u8
+#EXTINF:0 tvg-id="pervyj-plus-2" tvg-logo="https://af-play.com/storage/images/pack_logos/15fc2fd45e1527b6c33bb79e6f5366e5.png" catchup-source="http://bethoven.af-stream.com/pervyj-plus-2/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый канал (+2)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj-plus-2/video.m3u8
+#EXTINF:0 tvg-id="pervyj-plus-4" tvg-logo="https://af-play.com/storage/images/pack_logos/701d8b307ffe7c78372c93d5a38fc87c.png" catchup-source="http://bethoven.af-stream.com/pervyj-plus-4/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый канал (+4)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj-plus-4/video.m3u8
+#EXTINF:0 tvg-id="pervyj-plus-7" tvg-logo="https://af-play.com/storage/images/pack_logos/f75039d012b0234e9b13e61bb4dd3ea1.png" catchup-source="http://bethoven.af-stream.com/pervyj-plus-7/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Первый канал (+7)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/pervyj-plus-7/video.m3u8
+#EXTINF:0 tvg-id="rossija-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/rossija-hd.png" catchup-source="http://bethoven.af-stream.com/rossija-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Россия 1 HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rossija-hd/video.m3u8
+#EXTINF:0 tvg-id="rossija-hd-orig" tvg-logo="https://af-play.com/storage/images/channel_logos/rossija-hd.png" catchup-source="http://bethoven.af-stream.com/rossija-hd-orig/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Россия 1 HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rossija-hd-orig/video.m3u8
+#EXTINF:0 tvg-id="rossija1-plus-2" tvg-logo="https://af-play.com/storage/images/pack_logos/7199f27e62707f749e1a7cd04b62be11.png" catchup-source="http://bethoven.af-stream.com/rossija1-plus-2/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Россия 1 (+2)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rossija1-plus-2/video.m3u8
+#EXTINF:0 tvg-id="rossija1-plus-4" tvg-logo="https://af-play.com/storage/images/pack_logos/97078d13e01e4d2ed48630d91563f619.png" catchup-source="http://bethoven.af-stream.com/rossija1-plus-4/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Россия 1 (+4)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rossija1-plus-4/video.m3u8
+#EXTINF:0 tvg-id="rossija1-plus-7" tvg-logo="https://af-play.com/storage/images/pack_logos/f9c594060c1771e656e74b54314e5be9.png" catchup-source="http://bethoven.af-stream.com/rossija1-plus-7/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Россия 1 (+7)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rossija1-plus-7/video.m3u8
+#EXTINF:0 tvg-id="ren-tv" tvg-logo="https://af-play.com/storage/images/channel_logos/ren-tv.png" catchup-source="http://bethoven.af-stream.com/ren-tv/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",РЕН ТВ
+http://bethoven.af-stream.com:1600/s/fqytyg8v/ren-tv/video.m3u8
+#EXTINF:0 tvg-id="ren-tv-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/ren-tv-hd.png" catchup-source="http://bethoven.af-stream.com/ren-tv-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",РЕН ТВ HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/ren-tv-hd/video.m3u8
+#EXTINF:0 tvg-id="rentv-plus-2" tvg-logo="https://af-play.com/storage/images/pack_logos/4182e2e52d938ae46b2aa6f9b1ca8a11.png" catchup-source="http://bethoven.af-stream.com/rentv-plus-2/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",РЕН ТВ (+2)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rentv-plus-2/video.m3u8
+#EXTINF:0 tvg-id="rentv-plus-4" tvg-logo="https://af-play.com/storage/images/pack_logos/d9dd6ac64fbbf06cf824f4d78698017c.png" catchup-source="http://bethoven.af-stream.com/rentv-plus-4/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",РЕН ТВ (+4)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rentv-plus-4/video.m3u8
+#EXTINF:0 tvg-id="rentv-plus-7" tvg-logo="https://af-play.com/storage/images/pack_logos/e78d5f51aa4ab22e7657828334e77fff.png" catchup-source="http://bethoven.af-stream.com/rentv-plus-7/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",РЕН ТВ (+7)
+http://bethoven.af-stream.com:1600/s/fqytyg8v/rentv-plus-7/video.m3u8
+#EXTINF:0 tvg-id="nauka-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/nauka-hd.png" catchup-source="http://bethoven.af-stream.com/nauka-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Наука HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/nauka-hd/video.m3u8
+#EXTINF:0 tvg-id="nauka-hd-orig" tvg-logo="https://af-play.com/storage/images/pack_logos/8539db4bf73368f07a3f25ef2312441d.png" catchup-source="http://bethoven.af-stream.com/nauka-hd-orig/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Наука HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/nauka-hd-orig/video.m3u8
+#EXTINF:-1 tvg-name="UA Перший" tvg-logo="https://storage.freeutg.com/static/iptv/channels/logo/ch00239.png", UA Перший HD
+http://iptv.prosto.tv:7000/ch19/video.m3u8?secret=t1qp66r1
+#EXTINF:-1 tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00052.png", UA:Культура
+http://iptv.prosto.tv:7000/ch152/video.m3u8?secret=t1qp66r1
+#EXTINF:-1 tvg-rec="7" timeshift="7",Интер
+http://ott.watch/stream/H7V1HWZIHW/174.m3u8
+#EXTINF:-1 tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00002.png" tvg-id="2" tvg-name="Интер", Интер
+https://iptv.prosto.tv/id2/video.m3u8?secret=nszj91a4
+#EXTINF:-1 tvg-name="YEspryeso_TV" tvg-shift="+3" tvg-logo='https://storage.freeutg.com/static/iptv/channels/logo/espressoTV.png', Еспресо TV
+http://iptv.prosto.tv:7000/ch156/video.m3u8?secret=t1qp66r1
+#EXTINF:0 tvg-id="mega-ua" tvg-name="Мега",Мега
+http://ott.watch/stream/H7V1HWZIHW/325.m3u8
+#EXTINF:-1 tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00001.png" tvg-id="1" tvg-name="1+1", Канал 1+1 HD
+https://iptv.prosto.tv/id1/video.m3u8?secret=nszj91a4
+#EXTINF:-1,1+1 HD
+http://ott.watch/stream/H7V1HWZIHW/172.m3u8
+#EXTINF:0 tvg-id="1-plus-1" tvg-logo="https://af-play.com/storage/images/pack_logos/dcc93408b3d6f62ac91dbb86d626cdb2.png" catchup-source="http://bethoven.af-stream.com/1-plus-1/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",1+1
+http://bethoven.af-stream.com:1600/s/fqytyg8v/1-plus-1/video.m3u8
+#EXTINF:0 tvg-id="1-plus-1-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6966cc2c174cc706f56e4f86576cc1de.png" catchup-source="http://bethoven.af-stream.com/1-plus-1-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",1+1 Украина HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/1-plus-1-hd/video.m3u8
+#EXTINF:-1,1+1 Україна HD
+http://ott.watch/stream/H7V1HWZIHW/219.m3u8
+#EXTINF:-1,2+2
+http://ott.watch/stream/H7V1HWZIHW/173.m3u8
+#EXTINF:0 tvg-id="2-plus-2-ua" tvg-logo="https://af-play.com/storage/images/channel_logos/2-plus-2-ua.png" catchup-source="http://bethoven.af-stream.com/2-plus-2-ua/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",2+2
+http://bethoven.af-stream.com:1600/s/fqytyg8v/2-plus-2-ua/video.m3u8
+#EXTINF:0 tvg-id="ictv-ukraine" tvg-name="ICTV HD",ICTV HD
+http://ott.watch/stream/H7V1HWZIHW/158.m3u8
+#EXTINF:0 tvg-id="novy-kanal-ua" tvg-name="Новый Канал HD",Новый Канал HD
+http://ott.watch/stream/H7V1HWZIHW/157.m3u8
+#EXTINF:-1,CTБ HD
+http://ott.watch/stream/H7V1HWZIHW/156.m3u8
+#EXTINF:-1 tvg-name="Pryamoy" tvg-shift="+3" tvg-logo='https://storage.freeutg.com/static/iptv/channels/logo/pryamoi.png', Прямий
+http://iptv.prosto.tv:7000/ch24/video.m3u8?secret=t1qp66r1
+#EXTINF:-1 tvg-name="24_Tyelyekanal_novostyey_24" tvg-shift="+3" tvg-logo='https://storage.freeutg.com/static/iptv/channels/logo/news24.png', Телеканал новин 24
+http://iptv.prosto.tv:7000/ch25/video.m3u8?secret=t1qp66r1
+#EXTINF:-1, Суспільне Київ
+http://iptv.prosto.tv:7000/ch27/video.m3u8?secret=t1qp66r1
+#EXTINF:-1,ТЕТ HD
+http://ott.watch/stream/H7V1HWZIHW/338.m3u8
+#EXTINF:-1, ТК Киев
+http://iptv.prosto.tv:7000/ch26/video.m3u8?secret=t1qp66r1
+#EXTINF:-1 , 9 КАНАЛ Израиль
+http://ott.watch/stream/H7V1HWZIHW/20.m3u8
+#EXTINF:0 tvg-id="9-kanal" tvg-logo="https://af-play.com/storage/images/pack_logos/685aa2c9ce8f9c4460afa56f2e86d30d.png" catchup-source="http://bethoven.af-stream.com/9-kanal/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",9 Канал
+http://bethoven.af-stream.com:1600/s/fqytyg8v/9-kanal/video.m3u8
+#EXTINF:0 tvg-id="9-kanal-hd-il" tvg-logo="https://af-play.com/storage/images/pack_logos/321babe4b69535b62b58880335577081.png" catchup-source="http://bethoven.af-stream.com/9-kanal-hd-il/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",9 Канал HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/9-kanal-hd-il/video.m3u8
+#EXTINF:-1 , КЕШЕТ Израиль
+http://ott.watch/stream/H7V1HWZIHW/294.m3u8
+#EXTINF:-1 tvg-rec="7" timeshift="7",Channel 13 (Израиль)
+http://ott.watch/stream/H7V1HWZIHW/295.m3u8
+#EXTINF:0 tvg-id="upl1-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/1f223163a50cbc9f64ae6936fda3b38a.png" tvg-rec="7" catchup-days="7",UPL 1 HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/upl1-ua-hd/video.m3u8
+#EXTINF:-1 tvg-rec="7" timeshift="7",UPL.TV HD
+http://ott.watch/stream/H7V1HWZIHW/469.m3u8
+#EXTINF:-1 , Dynamo Kyiv TV HD
+http://ott.watch/stream/H7V1HWZIHW/396.m3u8
+#EXTINF:0 tvg-id="setanta-sport-plus-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/358b4cf3a1cd66bfa31aaf85f4b586eb.png" catchup-source="http://bethoven.af-stream.com/setanta-sport-plus-ua-hd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Setanta Sports + Ukraine HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/setanta-sport-plus-ua-hd/video.m3u8
+#EXTINF:0 tvg-id="setanta-sport-plus-ua-hd-orig" tvg-logo="https://af-play.com/storage/images/pack_logos/67242a615b18517824ecb1f5529fdb5c.png" catchup-source="http://bethoven.af-stream.com/setanta-sport-plus-ua-hd-orig/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Setanta Sports + Ukraine HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/setanta-sport-plus-ua-hd-orig/video.m3u8
+#EXTINF:-1 tvg-name="UNIAN_TV" tvg-logo="https://storage.freeutg.com/static/iptv/channels/logo/Unian.png", УНІАН
+http://ott.watch/stream/H7V1HWZIHW/341.m3u8
+#EXTINF:0 tvg-id="megogo-sport-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5b6ae619598a32628ea1fddd35605222.png" tvg-rec="7" catchup-days="7",MEGOGO Спорт HD
+http://bethoven.af-stream.com:1600/s/fqytyg8v/megogo-sport-ua-hd/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00022.png" tvg-id="22" tvg-name="УНІАН", УНІАН
+https://iptv.prosto.tv/id22/video.m3u8?secret=nszj91a4
+#EXTINF:0 tvg-id="dozhd" tvg-logo="https://af-play.com/storage/images/channel_logos/dozhd.png" catchup-source="http://bethoven.af-stream.com/dozhd/video-${start}-${duration}.m3u8?token=fqytyg8v" tvg-rec="7" catchup-days="7",Дождь
+http://bethoven.af-stream.com:1600/s/fqytyg8v/dozhd/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00485.png?1714577792", Дом HD
+https://iptv.prosto.tv/id485/video.m3u8?secret=nszj91a4
